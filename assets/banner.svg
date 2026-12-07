@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-labelledby="title desc">
+  <title id="title">Param Shah — Software Engineer</title><desc id="desc">A dark navy engineering portfolio banner, with a connected system topology and blue accents.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#091321"/><stop offset="1" stop-color="#101f38"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#819dbd" stroke-opacity=".085"/></pattern>
+    <linearGradient id="line"><stop stop-color="#52d6ed"/><stop offset="1" stop-color="#6386ff"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="998" height="268" rx="17" fill="url(#bg)" stroke="#29435d"/>
+  <rect x="2" y="2" width="996" height="266" rx="16" fill="url(#grid)"/>
+  <path d="M38 42h60" stroke="#53d3ef" stroke-width="3" stroke-linecap="round"/>
+  <text x="38" y="67" font-family="monospace" font-size="13" letter-spacing="3" fill="#8bb5d5">ENGINEERING / PORTFOLIO</text>
+  <text x="35" y="132" font-family="Arial, Helvetica, sans-serif" font-size="59" font-weight="700" fill="#f2f7ff">Param Shah</text>
+  <text x="39" y="170" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#72d8ee">Software Engineer · Ex-AWS Intern · MSCS</text>
+  <text x="39" y="204" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#a7b9d1">Building reliable systems and practical AI.</text>
+  <text x="39" y="242" font-family="monospace" font-size="12" letter-spacing="1.2" fill="#7d94b0">BACKEND   /   DISTRIBUTED SYSTEMS   /   APPLIED AI</text>
+  <g transform="translate(630 28)">
+    <g fill="none" stroke="#365d82" stroke-width="1.6">
+      <path d="M42 46H116V104H160M42 160H116V104M160 104H205V46H285M205 104V160H285"/>
+      <path d="M116 104V207H205V160" stroke-dasharray="4 5"/>
+    </g>
+    <g font-family="monospace" font-size="10" text-anchor="middle">
+      <g transform="translate(8 25)"><rect width="68" height="42" rx="8" fill="#132940" stroke="#426f98"/><text x="34" y="25" fill="#b9d3e8">API</text></g>
+      <g transform="translate(8 139)"><rect width="68" height="42" rx="8" fill="#132940" stroke="#426f98"/><text x="34" y="25" fill="#b9d3e8">EVENTS</text></g>
+      <g transform="translate(120 77)"><rect width="80" height="54" rx="11" fill="#173651" stroke="#68d5ed" stroke-width="2"/><text x="40" y="23" fill="#ecf7ff" font-size="12">CORE</text><text x="40" y="38" fill="#89cce1" font-size="9">SYSTEM</text></g>
+      <g transform="translate(251 25)"><rect width="68" height="42" rx="8" fill="#132940" stroke="#426f98"/><text x="34" y="25" fill="#b9d3e8">DATA</text></g>
+      <g transform="translate(251 139)"><rect width="68" height="42" rx="8" fill="#132940" stroke="#426f98"/><text x="34" y="25" fill="#b9d3e8">AI</text></g>
+      <text x="163" y="224" fill="#7799b8" letter-spacing="2">DESIGN · BUILD · VERIFY</text>
+    </g>
+    <circle r="3.6" fill="#72e3f3" cx="0" cy="0"><animateMotion dur="4s" repeatCount="indefinite" path="M76 46H116V104H120"/></circle>
+    <circle r="3.6" fill="#8b9eff" cx="0" cy="0"><animateMotion dur="4s" begin="1s" repeatCount="indefinite" path="M200 104H205V160H251"/></circle>
+    <circle cx="116" cy="104" r="3" fill="#72e3f3"/>
+  </g>
+</svg>
